@@ -7,7 +7,7 @@ body_class: cv-page
 ## Education
 
 ### PSL University — Paris, France
-###### *March 2023 – February 2026*
+###### *March 2023 – Today*
 - PhD in Artificial Intelligence
 - Joint research agreement between PSL University and Thales under the supervision of Prof. Tristan Cazenave.
 - Research topic: _Optimizing the trade-off between neural network performance and complexity for radar target detection_.
@@ -23,7 +23,7 @@ body_class: cv-page
 
 ## Work experience
 ### Research Scientist Intern — Adobe Research
-###### *March 2023 – February 2026 — Paris, France*
+###### *April 2026 – September 2026 — Paris, France*
 - Six-month research internship at the Adobe Research Paris lab, focusing on generative modeling and 3D representation learning for Gaussian splatting interactive applications.
 - Internship topic: *Reference-Free Gaussian Splatting Inpainting with 3D-Native Generative Priors*.
 - Responsible for leading the research project, designing and performing key experiments using large-scale computing infrastructure.
