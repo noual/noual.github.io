@@ -6,6 +6,12 @@ permalink: /publications.html
 
 ## Publications
 
+#### WINGS: Reference-free Gaussian Splatting Inpainting With 3D-Native Generative Priors
+
+*Noé Lallouet, Michael Fischer and Elie Michel*
+
+arXiv preprint, 2026, [https://arxiv.org/abs/2609.37816](https://arxiv.org/abs/2609.37816)
+
 #### Pareto‑NRPA: A Novel Monte Carlo Search Algorithm for Multi‑Objective Optimization
 
 *Noé Lallouet, Tristan Cazenave and Cyrille Enderli*

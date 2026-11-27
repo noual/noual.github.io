@@ -29,7 +29,7 @@ description: Noé Lallouet - PhD student in AI at LAMSADE, Paris Dauphine - PSL 
 
   <section class="home-main">
     <section class="biography">
-      <p class="intro" data-lettrine="2">I am currently a PhD student at LAMSADE, Paris Dauphine — PSL University, under the supervision of Prof. Tristan Cazenave. My research interests focus on characterising and improving the efficiency of neural methods for perception. To this day, my work has spanned neural architecture search, multi-objective optimisation and post-training, with applications to radar signal processing and 3D Gaussian splatting.</p>
+      <p class="intro" data-lettrine="2">I am currently a PhD student at LAMSADE, Paris Dauphine — PSL University, under the supervision of Prof. Tristan Cazenave. My research interests focus on characterising and improving the efficiency of neural methods for perception. To this day, my work has spanned neural architecture search, multi-objective optimisation and generative modelling, with applications to radar signal processing and 3D Gaussian splatting.</p>
       <script>
         (function () {
           const intro = document.querySelector('.home-main .biography .intro[data-lettrine]');
